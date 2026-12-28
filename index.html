@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Anfords accounts demo</title>
+<meta name="claude:search" content="A clickable accounting software demo for a toothpaste maker, with sample data. Covers sales invoices, vouchers with approval, bank reconciliation, cheques, ledger, trial balance, profit and loss, balance sheet, cash flow, budget, VAT and TDS, inventory, fixed assets, payroll, import and period closing. White layout in the blue and green of the Anfords logo. Also called a bookkeeping, general ledger or ERP finance prototype.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<div class="app">
+<aside id="side"><div class="brand"><div><img src="logo.webp" width="384" height="121" alt="Anfords"><span>Accounts, FY 2026-27</span></div><button class="icon only" id="shut" aria-label="Close menu"></button></div><nav id="nav" aria-label="Sections"></nav></aside>
+<div class="page"><header class="top"><button class="icon only" id="open" aria-label="Open menu"></button><span class="demo">Sample demo</span><label class="grow" for="jump"><span class="sr">Find a voucher or screen</span><input id="jump" type="search" list="jumps" placeholder="Find a voucher or screen" autocomplete="off"><datalist id="jumps"></datalist></label><label for="cur"><span class="sr">Report currency</span><select id="cur"><option>BDT</option><option>USD</option></select></label><label for="role"><span class="sr">Signed in as</span><select id="role"><option>Accounts officer</option><option>Finance manager</option><option>Auditor</option></select></label></header>
+<main id="main" tabindex="-1"><h1>Opening the books</h1></main>
+<footer><p>Early sample prepared for discussion by CODEXSOFT. Product names are Anfords' own. Parties, quantities, trade prices, amounts, tax rates and exchange rates are made up.</p><button id="reset">Reset sample data</button></footer></div></div>
+<div id="toast" role="status"></div><div id="tip" hidden></div>
+<script src="icons.js"></script><script src="books.js"></script><script src="app.js"></script>
+</body></html>
